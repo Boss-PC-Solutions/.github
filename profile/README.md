@@ -7,6 +7,19 @@ encrypted at rest.
 
 ---
 
+### 📈 InvestTrax — a portfolio tracker with lot-level precision
+
+Tracks holdings to the individual lot, with live prices and tax-ready reporting. Covers rollover,
+Roth, traditional and SEP IRAs, 401(k), 403(b) and taxable brokerage accounts, with IRS contribution
+limits tracked as you go. Transaction history imports from thirteen brokerages' own CSV exports, or
+from a template that takes any broker's.
+
+Optional cloud sync, backed by Azure, keeps devices in step.
+
+[Product](https://bosspc.com/investtrax/) · [Getting started](https://bosspc.com/investtrax/getting-started.html) · [Docs](https://bosspc.com/investtrax/docs.html) · [Download](https://github.com/Boss-PC-Solutions/InvestTrax-releases/releases)
+
+---
+
 ### 📉 BalanceTrax — *will there be enough in the account on the 15th?*
 
 A weekly cash-flow forecaster. It projects your balance forward from the bills and income you've
@@ -20,19 +33,6 @@ it answers it about next month rather than last month.
 
 > **Currently in public beta.** Complete and tested, but with less mileage than InvestTrax. Take a
 > backup before you import anything you care about.
-
----
-
-### 📈 InvestTrax — a portfolio tracker with lot-level precision
-
-Tracks holdings to the individual lot, with live prices and tax-ready reporting. Covers rollover,
-Roth, traditional and SEP IRAs, 401(k), 403(b) and taxable brokerage accounts, with IRS contribution
-limits tracked as you go. Transaction history imports from thirteen brokerages' own CSV exports, or
-from a template that takes any broker's.
-
-Optional cloud sync, backed by Azure, keeps devices in step.
-
-[Product](https://bosspc.com/investtrax/) · [Getting started](https://bosspc.com/investtrax/getting-started.html) · [Docs](https://bosspc.com/investtrax/docs.html) · [Download](https://github.com/Boss-PC-Solutions/InvestTrax-releases/releases)
 
 ---
 
