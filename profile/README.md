@@ -45,8 +45,7 @@ This is a design decision, not a feature that hasn't been built yet.
   because neither has any route to.
 - **Your data arrives by a file you exported yourself** — a broker's own CSV, or a fill-in template
   — so you can see exactly what goes in before it does.
-- **It's encrypted on disk**, with the key held by Windows DPAPI or the macOS Keychain and tied to
-  your user account on your machine.
+- **It's encrypted on disk**, with a key tied to your user account on your machine.
 
 The trade is real and worth stating: you do the importing. In exchange, there's no aggregator
 holding credentials to every account you own.
