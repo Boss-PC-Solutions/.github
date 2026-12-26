@@ -33,9 +33,10 @@ Please note two deliberate design decisions before reporting them as findings:
 - **Neither product asks for bank or brokerage credentials, and neither connects to a financial
   institution.** This is a product principle rather than a missing feature. "The app does not
   aggregate accounts automatically" is not a vulnerability.
-- **Data is stored locally and encrypted at rest**, with the key held by the operating system's own
-  facility — Windows DPAPI or the macOS Keychain — and tied to your user account on your machine.
-  There is no server holding your data and no account to create.
+- **Data is stored locally and encrypted at rest**, with a key tied to your user account on your
+  machine. On Windows, both products protect the key with Windows DPAPI. On a Mac, BalanceTrax keeps it
+  in the macOS Keychain, while InvestTrax relies on file permissions that let only your user account
+  read it. There is no server holding your data and no account to create.
 
 Anything that defeats the at-rest encryption, extracts the key, tampers with an update or installer,
 or lets one user on a shared machine read another's data is squarely in scope and worth reporting.
